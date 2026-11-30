@@ -166,7 +166,7 @@ notoriety - 악명, 나쁜 평판으로 유명함
 infirmity - 허약함, (정신적·신체적) 약점
 aberration - 일탈, 비정상적인 현상
 practitioners - (의사·전문가 등) 실무자, 개업 전문가
-perpetrator - 가해자, 범죄를 저지른 사람
+perpetrator - /ˈpɜːrpətreɪtər/ 가해자, 범죄를 저지른 사람, 범인 (the perpetrator of the crime) / (잘못·악행의) 장본인 (perpetrate 저지르다의 행위자)
 crude - 거친, 조잡한, 세련되지 못한
 instrument - 도구, 수단
 compulsion - 강제, 강요
@@ -362,7 +362,7 @@ ulterior motives - 숨은 의도, 속셈
 modest - 소박한, 검소한 / 겸손한
 warily - 조심스럽게, 경계하며
 grinned - 씩 웃었다 (크게 웃는 느낌)
-devious - 교활한, 정직하지 못한
+devious - /ˈdiːviəs/ 교활한, 정직하지 못한, 음흉한 (a devious plan 교활한 계획) / (길이) 구불구불한, 우회하는 (a devious route 돌아가는 길)
 infatuated - 홀딱 반한, 푹 빠진 (일시적 사랑)
 lighthearted - 가벼운 마음의, 유쾌한
 reconcile - (차이를) 조화시키다, 받아들이다
@@ -489,7 +489,7 @@ jaw - 턱 (위턱/아래턱)
 in proportion - ~에 비례하여, ~한 만큼
 stanza - 연 (시의 한 단락)
 monumentalisation - 기념비화, 신격화 (사람을 고정된 이미지로 만듦)
-curse - 저주 / (비유) 큰 고통, 재앙
+curse - /kɜːrs/ (동사) 저주하다 (The witch cursed him.) / 욕하다, 악담하다 (He cursed under his breath.) / (명사) 저주, 불운 (It was a curse.) / 골칫거리, 불행의 원인 (Money can sometimes be a curse.)
 chalk - 분필
 assonance - 유사모음 (모음 반복)
 alliteration - 두운법 (같은 자음 반복)
@@ -1186,7 +1186,7 @@ rendition - 표현, 해석, 연주 (작품의 해석·연주 방식)
 sheer - 순전한, 완전한 / 깎아지른 듯한
 trivialised - 하찮게 만들다, 경시하다
 salient - 현저한, 가장 중요한, 핵심적인
-plight - 곤경, 역경, 어려운 처지
+plight - /plaɪt/ 곤경, 역경, 어려운 처지 (the plight of refugees 난민들의 곤경) / (문어) 약속, 맹세 (plight one's troth 혼인을 서약하다)
 thrust - 핵심, 요지 / 밀치다, 밀어붙이다
 circumscribe - 제한하다, 한정하다 / (기하) 외접하다
 affair - 비밀 연애, 정사 / 사건, 일
@@ -1221,8 +1221,8 @@ solemn - 진지한, 엄숙한
 headstrong - 고집이 센, 완고한
 fool-hardy - 무모한, 앞뒤 안 가리는
 blase - 무덤덤한, 시큰둥한, 감흥이 없는
-gentrified - 젠트리피케이션된, 고급화된 (저소득층 지역이 부유층 유입으로 변화됨)
-dissident - 반체제 인사, 반정부 활동가 / 이견을 가진 사람
+gentrified - /ˈdʒentrɪfaɪd/ 젠트리피케이션된, 고급화된 (저소득층 지역이 부유층 유입으로 변화됨) (a gentrified neighborhood 고급화된 동네)
+dissident - /ˈdɪsɪdənt/ (명사) 반체제 인사, 반정부 활동가 (a political dissident 정치적 반체제 인사) / 이견을 가진 사람 / (형용사) 반체제의, 의견을 달리하는 (dissident voices 반대 목소리)
 applause - 박수갈채, 박수
 greeted - 맞이하다, 인사하다, 환영하다 (greet의 과거형)
 multitude - 다수, 수많음 / a multitude of = 수많은
@@ -1395,7 +1395,7 @@ doctorates - 박사 학위들 (doctorate의 복수형)
 decry - 매도하다, 공공연히 비난하다, 폄하하다
 eponymy - 이름을 딴 명칭의 사용, 시조·유래가 된 이름의 부여
 surreptitious - 은밀한, 슬그머니 하는, 몰래 이루어지는
-vanity - 허영심, 자만심 / 헛됨, 공허함
+vanity - /ˈvænəti/ 허영심, 자만심 (He is full of vanity.) / 자만, 자기 과시 (Vanity makes people arrogant.) / 헛됨, 덧없음, 허망함 (the vanity of human ambition)
 submultiple - 약수, 소분수 (단위의 분수 부분)
 annex - (영토를) 강제 병합하다 / 별관, 부속 건물
 cardinal - 가장 중요한, 근본적인 / (가톨릭) 추기경
@@ -1620,7 +1620,7 @@ intriguing - 흥미로운, 매혹적인, 호기심을 자극하는 (intrigue = �
 disgorged - 쏟아져 나왔다, 토해냈다 (disgorg의 과거형)
 sparrows - 참새들 (sparrow의 복수형)
 dilapidated - 허름한, 다 허물어진, 황폐한
-wretches - 가련한 사람들, 불쌍한 사람들 (wretch의 복수형)
+wretches - /ˈretʃɪz/ 가련한 사람들, 불쌍한 사람들, 비참한 자들 / (경멸) 악당들 (wretch의 복수형)
 vengeance - 복수, 앙갚음 (with a vengeance = 맹렬하게)
 appeased - 진정된, 달래진 (appease의 과거분사)
 interment - 매장, 장례식 (시신을 땅에 묻는 것)
@@ -2082,3 +2082,37 @@ redeem - /rɪˈdiːm/ 만회하다, 구원하다 / (쿠폰·상품권을) 상품
 dogma - /ˈdɒɡmə/ 교리, 신조 / (비판적) 독단적인 신념, 무비판적으로 받아들여지는 주장 (religious dogma = 종교 교리 / dogmatic = 독단적인)
 deficient - /dɪˈfɪʃnt/ 부족한, 결핍된, 불충분한 (iron-deficient = 철분이 부족한 / deficient in = ~이 부족한 / deficiency = 결핍)
 reformation - /ˌrefəˈmeɪʃn/ 개혁, 개선, 교정 / the Reformation = 종교개혁 (16세기 유럽의 개신교 운동 / reform = 개혁하다)
+unless - /ənˈles/ ~하지 않는 한, ~인 경우를 제외하면 (= if ... not / Unless you hurry, you'll be late = 서두르지 않으면 늦을 거야)
+feathers - /ˈfeðəz/ 깃털들 (feather의 복수형 / feather one's nest = 사리사욕을 채우다 / ruffle feathers = 심기를 건드리다)
+let alone - /let əˈləʊn/ ~은 말할 것도 없이, ~은커녕 (I can't afford a bike, let alone a car = 자전거도 못 사는데 차는 말할 것도 없다)
+earthly - /ˈɜːθli/ 지상의, 세속적인, 현세의 (earthly pleasures = 세속적 쾌락 / no earthly reason = (강조) 도무지 이유가 없는)
+seeming - /ˈsiːmɪŋ/ (형용사) 겉보기에는 ~인, 외관상의, ~처럼 보이는 (seeming contradiction = 겉보기에 모순 / seemingly = 겉보기에는)
+scouring - /ˈskaʊərɪŋ/ 문질러 닦는, 샅샅이 뒤지는 (scour의 현재분사 / scouring the area = 그 지역을 샅샅이 수색하는 / scouring pad = 수세미)
+assume role - /əˈsjuːm rəʊl/ 역할을 맡다 (assume = 떠맡다, 가정하다 / assume responsibility = 책임을 지다)
+whereby - /weəˈbaɪ/ (격식) 그것에 의해, 그로 인해 (= by which / a system whereby citizens vote = 시민들이 투표하는 방식의 제도)
+has been worked out - /hæz biːn wɜːkt aʊt/ 규명되어 왔다, 밝혀졌다 (work out의 수동태 현재완료 / work out = 해결하다, 알아내다)
+whence - /wens/ (문어·고어) 어디에서, 그곳으로부터 (= from where / the place whence he came = 그가 떠나온 곳)
+reclaimed - /rɪˈkleɪmd/ 되찾은, 회복한, 재생한, 개간한 (reclaim의 과거형·과거분사 / reclaimed land = 간척지, 개간지 / reclaimed wood = 재생 목재)
+alacrity - /əˈlækrəti/ 열의, 의욕, 재빠름, 흔쾌히 하는 태도 (with alacrity = 기꺼이, 재빨리)
+mercilessly - /ˈmɜːsɪləsli/ 무자비하게, 가차 없이 (merciless = 무자비한 / mercilessly teased = 무자비하게 놀림당한)
+veins - /veɪnz/ 정맥들, 혈관들 (vein의 복수형 / (잎의) 잎맥 / (광물의) 광맥 / in the same vein = 같은 맥락에서)
+entrapment - /ɪnˈtræpmənt/ 함정 수사, 덫에 빠뜨림 (법: 범죄를 저지르도록 유도하는 수사 기법) / 갇힘, 포획 (nerve entrapment = 신경 포착 증후군)
+subjected to - /səbˈdʒektɪd tuː/ ~을 겪게 된, ~에 노출된, ~을 당한 (subject A to B = A에게 B를 겪게 하다 / subjected to abuse = 학대를 당한)
+Führer (Fuhrer) - /ˈfjʊərə/ 지도자, 총통 (독일어로 '지도자' / 특히 나치 독일에서 히틀러를 가리키던 칭호)
+meet on the level - /miːt ɒn ðə ˈlevl/ 공정하고 정직하게 만나다 (on the level = 정직한, 공명정대한)
+part on the square - /pɑːt ɒn ðə skweə/ 서로 정당하고 떳떳한 관계로 헤어지다 (on the square = 정직하게, 공정하게)
+vernacular - /vərˈnækjələr/ 자국어, 토착어, 일상어 (the vernacular: 그 지역 사람들이 일상에서 쓰는 말) / 방언, 구어체 / (건축·미술) 토속적인, 그 지방 고유의 (vernacular architecture 토속 건축)
+stationery - /ˈsteɪʃəneri/ 문구류, 문방구 (writing paper, pens 등) (stationary 정지된과 혼동 주의 - stationery는 letter의 e처럼 'e'로 끝나는 문구류)
+stirs - /stɜːrz/ (동사 stir의 3인칭 단수) 젓다, 휘젓다 (stirs the soup) / (감정을) 불러일으키다, 자극하다 (stirs up memories/emotions) / 살짝 움직이다, 뒤척이다 (stirs in his sleep) / (명사 복수) 소동, 동요
+betray - /bɪˈtreɪ/ 배신하다, (신뢰를) 저버리다 (He betrayed his friend. / She betrayed my trust.) / (감정·비밀 등을) 무의식중에 드러내다, 내비치다 (His voice betrayed his nervousness. 그의 목소리가 긴장을 드러냈다)
+enumerating - /ɪˈnuːməreɪtɪŋ/ (enumerate의 현재분사) 열거하는, 하나하나 나열하는 (enumerating the reasons 이유를 열거하며) / 세다, 수를 헤아리는 (enumerate: 낱낱이 세다, 목록으로 들다)
+adoration - /ˌædəˈreɪʃn/ 흠모, 열렬한 사랑, 숭배 (the adoration of fans 팬들의 열렬한 사랑) / (신에 대한) 경배, 예배 (the adoration of God)
+impress - /ɪmˈpres/ 깊은 인상을 주다, 감동시키다 (He impressed the interviewer.) / (생각·중요성을) 각인시키다, 강조하다 (impress A on B: B에게 A를 깊이 인식시키다) / (도장·무늬를) 찍다, 눌러 새기다
+impair - /ɪmˈper/ (기능·능력·가치를) 손상시키다, 약화시키다 (Alcohol impairs judgment. 술은 판단력을 떨어뜨린다) / (시력·청력 등을) 해치다 (impaired vision 손상된 시력)
+canteen - /kænˈtiːn/ (학교·회사·군부대의) 구내식당 (the school canteen) / (영) 매점 / 휴대용 물통, 수통 (a soldier's canteen) / (식기·수저 세트를 담은) 상자
+demure - /dɪˈmjʊr/ (특히 여성이) 얌전한, 조신한, 수수한 (a demure smile 수줍은 미소) / 점잔 빼는, 내숭 떠는 (demurely: 얌전하게)
+bachelor - /ˈbætʃələr/ 미혼 남성, 총각 (a confirmed bachelor 독신주의자) / 학사 (학위) (a bachelor's degree 학사 학위, Bachelor of Science 이학사)
+spree - /spriː/ (한바탕) 마구 해대기, 흥청망청 (a shopping spree 쇼핑 폭주 / a spending spree 돈을 마구 씀) / 광란, 소동 (a killing spree 연쇄 살상)
+fends off - /fendz ɔːf/ (fend off의 3인칭 단수) (공격·질문·비판 등을) 막아내다, 물리치다 (fends off criticism 비판을 막아내다) / (경쟁자·위험 등을) 피하다, 쫓아내다 (fends off competitors)
+amorous - /ˈæmərəs/ 연애의, 사랑에 빠진, 호색의 (an amorous glance 정열적인 눈길 / amorous advances 구애, 성적 접근) / 사랑을 나타내는, 애욕적인
+insensitive - /ɪnˈsensətɪv/ 배려심 없는, 둔감한, 무신경한 (an insensitive remark 배려 없는 말) / (~에) 무감각한, 영향받지 않는 (insensitive to pain 통증에 무감각한)
