@@ -444,7 +444,7 @@ score - 악보
 speculated - 추측하다
 infuse - 불어넣다, 주입하다
 vigour - 활력, 생기
-brilliant - 뛰어난, 훌륭한
+brilliant - /ˈbrɪljənt/ 뛰어난, 훌륭한, 총명한 (a brilliant idea 기막힌 생각 / a brilliant scientist 탁월한 과학자) / (빛·색이) 눈부신, 밝게 빛나는 (brilliant sunshine 눈부신 햇빛) / (영, 구어) 아주 좋은, 멋진 (Brilliant! 정말 멋져!)
 blissful - 매우 행복한
 indifference - 무관심
 maze - 미로 / 복잡한 상황
@@ -765,7 +765,7 @@ exploitative - 착취적인
 pirates - 해적들 / 불법 복제자들
 smugglers - 밀수업자들, 밀수꾼들
 succession - 연속, 잇따름 / 승계
-deplore - 개탄하다, 강하게 비난하다
+deplore - /dɪˈplɔːr/ 개탄하다, 강하게 비난하다 (deplore the violence 폭력을 개탄하다) / 몹시 안타까워하다, 한탄하다 (We deplore the loss of life. 인명 손실을 통탄한다) / (형용사) deplorable: 개탄스러운, 비참한
 chinaware - 도자기 식기류, 자기(磁器) 그릇
 ornament - 장식품, 장식물
 fleetness - 빠름, 민첩함, 신속함
@@ -952,7 +952,7 @@ unfettered - 속박받지 않는, 자유로운
 inconceivable - 상상할 수 없는, 믿기 어려운
 vacuous - 공허한, 내용 없는
 precedence - 우선권, 우선순위
-moan - 신음하다, 불평하다
+moan - /moʊn/ 신음하다, 끙끙거리다 (He moaned in pain. 그는 고통에 신음했다) / 불평하다, 투덜대다 (moan about the weather 날씨에 대해 투덜대다) / (명사) 신음 소리, 불평 / (바람 등이) 으스스한 소리를 내다
 incomprehensible - 이해할 수 없는
 pontification - 잘난 체하며 훈계하는 말, 권위적인 설교
 thesaurus - 유의어 사전
@@ -1350,7 +1350,8 @@ transcendental - 초월적인, 경험을 넘어서는
 treble - 3배가 되다, 3배로 만들다 / 최고음, 고음
 urinated - 배뇨하다
 verdict - 평결, 판결, 결정, 의견
-withdrawn - 내성적인hailed - (칭찬·환호하며) 칭송받았다, 환영받았다
+withdrawn - /wɪðˈdrɔːn/ 내성적인, 사람들과 어울리지 않고 위축된 (a withdrawn child 위축된 아이) / (withdraw의 과거분사) 철수된, 철회된, 인출된
+hailed - (칭찬·환호하며) 칭송받았다, 환영받았다
 surplus - 흑자, 잉여, 과잉 (budget surplus = 재정 흑자)
 ethnic - 민족의, 인종의
 on-the-spot - 현장의, 즉석의
@@ -1518,7 +1519,7 @@ forbearances - 인내들, 관용들 (forbearance의 복수형 / 참고 견디는
 observe - 관찰하다 / (기념일·의식을) 기념하다, 지키다 (observe a holiday = 휴일을 지키다)
 swarms - 떼, 무리, 군집 / 떼를 지어 다니다, 바글거리다 (swarms of = 수많은 무리의)
 pea - 완두콩 / as like as two peas = 꼭 닮은 / pea-sized = 완두콩만한 크기의
-pineal - 송과선의 (pineal gland = 송과선 / 뇌 속 멜라토닌 분비 기관)
+pineal - /ˈpɪniəl/ 송과선의 (pineal gland /ˈpɪniəl ɡlænd/ = 송과선 / 뇌 속 멜라토닌 분비 기관, 수면·각성 주기 조절)
 gland - 샘, 선(腺) (분비 기관 / sweat gland = 땀샘 / lymph gland = 림프샘)
 rodents - 설치류들 (rodent의 복수형 / 쥐·다람쥐·비버 등 이빨로 갉는 포유류)
 baptismal - 세례의 (baptismal name = 세례명 / 기독교식 이름)
@@ -1590,7 +1591,7 @@ defies - 반항하다, 거스르다, ~을 불가능하게 하다 (defy의 3인�
 workable model - 실행 가능한 모델, 실용적인 모델
 prophetic - 예언적인, 예언자의 (prophetic vision = 예언적 통찰)
 secular - 세속적인, 비종교적인 (secular society = 세속 사회)
-revelation - 계시, 폭로, 드러냄 (a revelation = 놀라운 발견)
+revelation - /ˌrevəˈleɪʃn/ 계시 (신의 뜻이 드러남), 폭로, 드러냄 (the revelation of the truth 진실의 폭로) / 놀라운 발견, 뜻밖의 깨달음 (a revelation to me 나에게는 놀라운 발견)
 colossal - 거대한, 엄청난, 막대한
 clairvoyant - 천리안을 가진, 예지력이 있는, 통찰력이 있는
 reservoirs - 저수지들, 저장소들 / (비유) 보고(寶庫), 축적된 것들 (reservoir of knowledge = 지식의 보고)
@@ -1611,7 +1612,7 @@ cantankerousness - 까칠함, 툭하면 싸우는 성질, 고약한 성미
 tussle - 다툼, 몸싸움 / 다투다, 씨름하다
 misgivings - 불안감, 의구심, 염려 (have misgivings about = ~에 대해 불안을 느끼다)
 infiltrated - 침투한, 스며든 (infiltrate의 과거분사)
-impertinent - 무례한, 건방진, 주제넘은
+impertinent - /ɪmˈpɜːrtnənt/ 무례한, 건방진, 주제넘은 (an impertinent question 무례한 질문) / (격식) 적절하지 않은, 관련 없는 (impertinent to the matter 그 일과 무관한)
 integral - 필수적인, 없어서는 안 될 / 완전한 (integral part = 필수적인 부분)
 indigenous - 토착의, 원주민의, 그 지역 고유의 (indigenous people = 원주민)
 moderated - 완화된, 완화했다 / 중재했다 (moderate의 과거형)
@@ -2116,3 +2117,23 @@ spree - /spriː/ (한바탕) 마구 해대기, 흥청망청 (a shopping spree �
 fends off - /fendz ɔːf/ (fend off의 3인칭 단수) (공격·질문·비판 등을) 막아내다, 물리치다 (fends off criticism 비판을 막아내다) / (경쟁자·위험 등을) 피하다, 쫓아내다 (fends off competitors)
 amorous - /ˈæmərəs/ 연애의, 사랑에 빠진, 호색의 (an amorous glance 정열적인 눈길 / amorous advances 구애, 성적 접근) / 사랑을 나타내는, 애욕적인
 insensitive - /ɪnˈsensətɪv/ 배려심 없는, 둔감한, 무신경한 (an insensitive remark 배려 없는 말) / (~에) 무감각한, 영향받지 않는 (insensitive to pain 통증에 무감각한)
+ill-advised - /ˌɪl ədˈvaɪzd/ 현명하지 못한, 무분별한, 경솔한 (an ill-advised decision 경솔한 결정 / It would be ill-advised to ~ ~하는 것은 현명하지 못하다)
+incarnation - /ˌɪnkɑːrˈneɪʃn/ 화신, 구현, 전형 (the incarnation of evil 악의 화신) / (특정 시기의) 모습, 버전 (the latest incarnation of the software) / (신·영혼의) 현신, 환생 (a previous incarnation 전생)
+waggle - /ˈwæɡl/ (짧게 빠르게) 흔들다, 흔들리다 (The dog waggled its tail. 개가 꼬리를 흔들었다) / (꿀벌의) 8자 춤, 꿀 위치를 알리는 춤 (the waggle dance)
+nectar - /ˈnektər/ (꽃의) 꿀, 화밀 (bees collect nectar from flowers) / (그리스 신화) 신들의 음료 / 과즙 음료, 넥타 (peach nectar) / 감미로운 것, 달콤한 음료
+headbutt - /ˈhedbʌt/ 박치기하다, 머리로 들이받다 (He headbutted the ball. 그는 머리로 공을 받았다) / (명사) 박치기, 헤딩 (a headbutt to the nose 코에 박치기)
+counterproductive - /ˌkaʊntərprəˈdʌktɪv/ 역효과를 낳는, 비생산적인, 오히려 해가 되는 (a counterproductive approach 역효과를 낳는 접근 / It would be counterproductive to ~ ~하는 것은 오히려 역효과다)
+basking - /ˈbæskɪŋ/ (bask의 현재분사) (햇볕을) 쬐는, 일광욕하는 (basking in the sun 햇볕을 쬐며) / (칭찬·호의·영광을) 만끽하는, 누리는 (basking in glory/praise 영광·칭찬을 만끽하며)
+vocational - /voʊˈkeɪʃənl/ 직업과 관련된, 직업 교육의 (vocational training 직업 훈련 / a vocational school 직업 학교) / 실무 중심의 (vocational courses 실무 과정)
+intricate - /ˈɪntrɪkət/ 복잡한, 정교한, 세밀한 (an intricate design 정교한 무늬 / an intricate plot 복잡하게 얽힌 줄거리) / 이해하기 어려울 만큼 얽힌 (intricacies: 복잡한 세부 사항)
+brick - /brɪk/ 벽돌 (a brick wall 벽돌 벽 / build with bricks 벽돌로 짓다) / 벽돌 모양의 덩어리 (a brick of cheese) / (구어) 믿음직한 사람, 의리 있는 사람 (He's a brick.) / (구어) 먹통이 된 전자기기 (bricked phone)
+intensification - /ɪnˌtensɪfɪˈkeɪʃn/ 강화, 심화, 격화 (the intensification of the conflict 갈등의 격화) / (농업) 집약화 (agricultural intensification) / (사진) 증감, 보강 (intensify: 강화하다, 심해지다)
+synthesis - /ˈsɪnθəsɪs/ 종합, 통합, 합성 (a synthesis of ideas 사상의 종합) / (화학·생물) 합성 (protein synthesis 단백질 합성 / photosynthesis 광합성) / (복수형) syntheses /ˈsɪnθəsiːz/
+obsession - /əbˈseʃn/ 집착, 강박, 사로잡힘 (an obsession with money 돈에 대한 집착) / 집착의 대상, 강박 관념 (Fitness has become an obsession.) / (심리) 강박 사고
+predates - /ˌpriːˈdeɪts/ (predate의 3인칭 단수) ~보다 앞서다, ~보다 먼저 존재하다 (The church predates the town. 그 교회는 마을보다 오래되었다) / (문서 등의) 날짜를 실제보다 앞당겨 적다
+debased - /dɪˈbeɪst/ (debase의 과거형·과거분사) 품위가 떨어진, 질이 낮아진, 타락한 (a debased language 변질된 언어) / (화폐가) 품질이 저하된, 금속 함량이 줄어든 (debased currency 악화(惡貨)) / 가치를 떨어뜨렸다, 품위를 떨어뜨렸다
+all over the place - /ɔːl ˈoʊvər ðə pleɪs/ 여기저기에, 온 사방에 (Toys were all over the place. 장난감이 여기저기 널려 있었다) / (구어) 갈피를 못 잡는, 두서없는, 뒤죽박죽인 (His argument was all over the place. 그의 주장은 두서가 없었다)
+sloppily - /ˈslɑːpɪli/ 엉성하게, 대충대충, 허술하게 (a sloppily written report 엉성하게 쓴 보고서) / 단정치 못하게, 지저분하게 (sloppily dressed 옷을 아무렇게나 입은)
+gleaned - /ɡliːnd/ (glean의 과거형·과거분사) (정보·사실을) 조금씩 모아 알아냈다, 얻어냈다 (gleaned from various sources 여러 출처에서 얻은) / (추수 후 밭에서) 이삭을 주웠다
+pseudo-Latin - /ˌsuːdoʊ ˈlætn/ 가짜 라틴어, 라틴어처럼 들리게 꾸며낸 말 (라틴어 느낌을 흉내 낸 엉터리 표현) (a pseudo-Latin motto 라틴어인 척하는 가짜 표어) / (pseudo-: ~인 척하는, 모조의)
+subsidies - /ˈsʌbsədiz/ (subsidy의 복수형) 보조금, 지원금 (government subsidies 정부 보조금 / agricultural subsidies 농업 보조금) / 장려금, 국가 지원
